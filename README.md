@@ -22,7 +22,7 @@ Copy and paste the snippet below into any HTML page, WordPress post, or document
 
 ```html
 <iframe
-  src="[https://www.calcnet.cv/financial-calculators/mortgage-calculator?embed=true](https://www.calcnet.cv/financial-calculators/mortgage-calculator?embed=true)"
+  src="https://www.calcnet.cv/financial-calculators/mortgage-calculator?embed=true"
   width="100%"
   height="720"
   style="border: 1px solid #e2e8f0; border-radius: 12px;"
@@ -30,7 +30,7 @@ Copy and paste the snippet below into any HTML page, WordPress post, or document
   title="Mortgage Calculator by CalcNet"
 ></iframe>
 <p style="font-size: 13px; margin-top: 6px;">
-  <a href="[https://www.calcnet.cv/financial-calculators/mortgage-calculator](https://www.calcnet.cv/financial-calculators/mortgage-calculator)" target="_blank" rel="noopener">
+  <a href="https://www.calcnet.cv/financial-calculators/mortgage-calculator" target="_blank" rel="noopener">
     Mortgage Calculator — Powered by CalcNet
   </a>
 </p>
